@@ -1,0 +1,22 @@
+{
+ "name": "11010N2",
+ "directory": "11010N2",
+ "formula": "C176H48B16N48Ni4O32S8",
+ "natoms": 332,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": true,
+ "kmesh": [
+  1,
+  1,
+  6
+ ],
+ "n_path_kpoints": 57,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "3D",
+ "tier": 2
+}

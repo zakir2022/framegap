@@ -1,0 +1,31 @@
+{
+ "name": "18161N2",
+ "directory": "18161N2",
+ "formula": "C90H42N18S6",
+ "natoms": 156,
+ "natoms_input": 156,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  3
+ ],
+ "n_path_kpoints": 42,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 2316,
+ "ml_gap": "2.0526301155198885",
+ "ml_gap_std": "0.41896961670749716",
+ "rank_conductor": "65",
+ "rank_photocatalyst": "687",
+ "rank_support": "3",
+ "selected_for": "support",
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

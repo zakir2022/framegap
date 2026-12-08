@@ -1,0 +1,22 @@
+{
+ "name": "22360N2",
+ "directory": "22360N2",
+ "formula": "C72H42N4NiS4",
+ "natoms": 123,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": true,
+ "kmesh": [
+  6,
+  2,
+  1
+ ],
+ "n_path_kpoints": 72,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "3D",
+ "tier": 1
+}

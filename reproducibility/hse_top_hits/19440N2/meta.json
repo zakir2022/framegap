@@ -1,0 +1,31 @@
+{
+ "name": "19440N2",
+ "directory": "19440N2",
+ "formula": "C160H104Cu2N32",
+ "natoms": 298,
+ "natoms_input": 298,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": true,
+ "kmesh": [
+  1,
+  1,
+  4
+ ],
+ "n_path_kpoints": 42,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 11682,
+ "ml_gap": "2.049312756105828",
+ "ml_gap_std": "0.19828239370102485",
+ "rank_conductor": "1",
+ "rank_photocatalyst": "187",
+ "rank_support": "17",
+ "selected_for": "conductor",
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

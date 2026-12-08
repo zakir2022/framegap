@@ -1,0 +1,380 @@
+{
+ "functional": "hse06",
+ "relax": false,
+ "bands": true,
+ "jobs": [
+  {
+   "name": "19440N2",
+   "directory": "19440N2",
+   "formula": "C160H104Cu2N32",
+   "natoms": 298,
+   "natoms_input": 298,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    4
+   ],
+   "n_path_kpoints": 42,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 11682,
+   "ml_gap": "2.049312756105828",
+   "ml_gap_std": "0.19828239370102485",
+   "rank_conductor": "1",
+   "rank_photocatalyst": "187",
+   "rank_support": "17",
+   "selected_for": "conductor",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "22030N2",
+   "directory": "22030N2",
+   "formula": "C64H16CoF8N24",
+   "natoms": 113,
+   "natoms_input": 226,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 1552,
+   "ml_gap": "2.274618512458217",
+   "ml_gap_std": "0.10157969158516889",
+   "rank_conductor": "23",
+   "rank_photocatalyst": "1",
+   "rank_support": "90",
+   "selected_for": "photocatalyst",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "19051N2",
+   "directory": "19051N2",
+   "formula": "C72H30N12S6",
+   "natoms": 120,
+   "natoms_input": 240,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 54,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 1803,
+   "ml_gap": "2.0551733202738",
+   "ml_gap_std": "0.45561836253567395",
+   "rank_conductor": "62",
+   "rank_photocatalyst": "714",
+   "rank_support": "1",
+   "selected_for": "support",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "20240C2",
+   "directory": "20240C2",
+   "formula": "C64H20N16Ni",
+   "natoms": 101,
+   "natoms_input": 202,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    6,
+    1,
+    1
+   ],
+   "n_path_kpoints": 57,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 1172,
+   "ml_gap": "2.1321878926250752",
+   "ml_gap_std": "0.20909490194237806",
+   "rank_conductor": "2",
+   "rank_photocatalyst": "27",
+   "rank_support": "19",
+   "selected_for": "conductor",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "18082N2",
+   "directory": "18082N2",
+   "formula": "C120H68Co2F4N16",
+   "natoms": 210,
+   "natoms_input": 420,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    5,
+    1,
+    1
+   ],
+   "n_path_kpoints": 64,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 7305,
+   "ml_gap": "2.4132435786772835",
+   "ml_gap_std": "0.1297325515816495",
+   "rank_conductor": "37",
+   "rank_photocatalyst": "2",
+   "rank_support": "154",
+   "selected_for": "photocatalyst",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "19050N2",
+   "directory": "19050N2",
+   "formula": "C66H30N12S6",
+   "natoms": 114,
+   "natoms_input": 228,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 54,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 1586,
+   "ml_gap": "2.054109826029726",
+   "ml_gap_std": "0.43657599866802094",
+   "rank_conductor": "64",
+   "rank_photocatalyst": "702",
+   "rank_support": "2",
+   "selected_for": "support",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "21570N3",
+   "directory": "21570N3",
+   "formula": "C120H80N8S8",
+   "natoms": 216,
+   "natoms_input": 864,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    1
+   ],
+   "n_path_kpoints": 69,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 2613,
+   "ml_gap": "2.2113142656205507",
+   "ml_gap_std": "0.2648583148611002",
+   "rank_conductor": "3",
+   "rank_photocatalyst": "66",
+   "rank_support": "293",
+   "selected_for": "conductor",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "22031N2",
+   "directory": "22031N2",
+   "formula": "C64H16CuF8N24Ni",
+   "natoms": 114,
+   "natoms_input": 228,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 1586,
+   "ml_gap": "2.2238498695650915",
+   "ml_gap_std": "0.15301763740633306",
+   "rank_conductor": "12",
+   "rank_photocatalyst": "3",
+   "rank_support": "45",
+   "selected_for": "photocatalyst",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "18161N2",
+   "directory": "18161N2",
+   "formula": "C90H42N18S6",
+   "natoms": 156,
+   "natoms_input": 156,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    3
+   ],
+   "n_path_kpoints": 42,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 2316,
+   "ml_gap": "2.0526301155198885",
+   "ml_gap_std": "0.41896961670749716",
+   "rank_conductor": "65",
+   "rank_photocatalyst": "687",
+   "rank_support": "3",
+   "selected_for": "support",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "21650N2",
+   "directory": "21650N2",
+   "formula": "C64H8CoCuF8N16O8",
+   "natoms": 106,
+   "natoms_input": 212,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 1322,
+   "ml_gap": "2.1470899001802466",
+   "ml_gap_std": "0.19387785554033612",
+   "rank_conductor": "4",
+   "rank_photocatalyst": "14",
+   "rank_support": "20",
+   "selected_for": "conductor",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "20052N2",
+   "directory": "20052N2",
+   "formula": "C152H88Cu2N16O8",
+   "natoms": 266,
+   "natoms_input": 532,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 54,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 13191,
+   "ml_gap": "2.188197490089014",
+   "ml_gap_std": "0.15519139831708795",
+   "rank_conductor": "10",
+   "rank_photocatalyst": "4",
+   "rank_support": "37",
+   "selected_for": "photocatalyst",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "21660N2",
+   "directory": "21660N2",
+   "formula": "C30H12N6S3",
+   "natoms": 51,
+   "natoms_input": 102,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    7,
+    2,
+    2
+   ],
+   "n_path_kpoints": 56,
+   "hse_band_path": true,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 4954,
+   "ml_gap": "2.0485533574322115",
+   "ml_gap_std": "0.3924522046407925",
+   "rank_conductor": "66",
+   "rank_photocatalyst": "664",
+   "rank_support": "4",
+   "selected_for": "support",
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  }
+ ],
+ "estimated_core_hours_total": 51082
+}

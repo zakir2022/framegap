@@ -1,0 +1,31 @@
+{
+ "name": "19051N2",
+ "directory": "19051N2",
+ "formula": "C72H30N12S6",
+ "natoms": 120,
+ "natoms_input": 240,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  6
+ ],
+ "n_path_kpoints": 54,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 1803,
+ "ml_gap": "2.0551733202738",
+ "ml_gap_std": "0.45561836253567395",
+ "rank_conductor": "62",
+ "rank_photocatalyst": "714",
+ "rank_support": "1",
+ "selected_for": "support",
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

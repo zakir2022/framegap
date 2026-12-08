@@ -1,0 +1,31 @@
+{
+ "name": "18082N2",
+ "directory": "18082N2",
+ "formula": "C120H68Co2F4N16",
+ "natoms": 210,
+ "natoms_input": 420,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": true,
+ "kmesh": [
+  5,
+  1,
+  1
+ ],
+ "n_path_kpoints": 64,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 7305,
+ "ml_gap": "2.4132435786772835",
+ "ml_gap_std": "0.1297325515816495",
+ "rank_conductor": "37",
+ "rank_photocatalyst": "2",
+ "rank_support": "154",
+ "selected_for": "photocatalyst",
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

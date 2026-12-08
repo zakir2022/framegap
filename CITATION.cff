@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use FrameGap in your research, please cite it as below."
+type: software
+title: "FrameGap: finding conducting and semiconducting framework materials"
+abstract: >-
+  FrameGap screens covalent organic frameworks, metal-organic frameworks and framework
+  hybrids for electronic conduction. It combines an uncertainty-aware machine-learning
+  band-gap model, a conduction-pathway classifier with a 0D-3D dimensionality label,
+  band-edge alignment against water-splitting and CO2-reduction potentials, carrier
+  effective masses, task-specific rankings and ready-to-run HSE06 job bundles.
+version: 0.1.0.dev0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/zakir2022/framegap"
+keywords:
+  - covalent organic frameworks
+  - metal-organic frameworks
+  - band gap
+  - electrical conductivity
+  - photocatalysis
+  - machine learning
+  - hybrid density functional theory
+authors:
+  - family-names: Ullah
+    given-names: Zakir
+    orcid: "https://orcid.org/0000-0001-8647-1986"
+    affiliation: "Department of Materials Science and Engineering, Chungnam National University"
+    email: azazay1@gmail.com

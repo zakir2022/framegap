@@ -1,0 +1,22 @@
+{
+ "name": "18080N2",
+ "directory": "18080N2",
+ "formula": "C120H72Co2N16",
+ "natoms": 210,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": true,
+ "kmesh": [
+  5,
+  1,
+  1
+ ],
+ "n_path_kpoints": 64,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "2D",
+ "tier": 1
+}

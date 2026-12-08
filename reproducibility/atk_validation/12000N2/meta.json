@@ -1,0 +1,22 @@
+{
+ "name": "12000N2",
+ "directory": "12000N2",
+ "formula": "C36H24N6O6",
+ "natoms": 72,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  6
+ ],
+ "n_path_kpoints": 57,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "3D",
+ "tier": 1
+}

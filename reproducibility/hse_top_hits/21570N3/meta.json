@@ -1,0 +1,31 @@
+{
+ "name": "21570N3",
+ "directory": "21570N3",
+ "formula": "C120H80N8S8",
+ "natoms": 216,
+ "natoms_input": 864,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  1
+ ],
+ "n_path_kpoints": 69,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 2613,
+ "ml_gap": "2.2113142656205507",
+ "ml_gap_std": "0.2648583148611002",
+ "rank_conductor": "3",
+ "rank_photocatalyst": "66",
+ "rank_support": "293",
+ "selected_for": "conductor",
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

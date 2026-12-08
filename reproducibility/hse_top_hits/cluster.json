@@ -1,0 +1,12 @@
+{
+ "nodes": 1,
+ "ntasks_per_node": 64,
+ "walltime": "48:00:00",
+ "partition": null,
+ "account": null,
+ "modules": [
+  "# module load vasp/6.4.3"
+ ],
+ "vasp_cmd": "mpirun vasp_std",
+ "pp_path_hint": "$VASP_PP_PATH/potpaw_PBE"
+}

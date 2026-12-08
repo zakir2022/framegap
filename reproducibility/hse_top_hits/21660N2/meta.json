@@ -1,0 +1,31 @@
+{
+ "name": "21660N2",
+ "directory": "21660N2",
+ "formula": "C30H12N6S3",
+ "natoms": 51,
+ "natoms_input": 102,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": false,
+ "kmesh": [
+  7,
+  2,
+  2
+ ],
+ "n_path_kpoints": 56,
+ "hse_band_path": true,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 4954,
+ "ml_gap": "2.0485533574322115",
+ "ml_gap_std": "0.3924522046407925",
+ "rank_conductor": "66",
+ "rank_photocatalyst": "664",
+ "rank_support": "4",
+ "selected_for": "support",
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

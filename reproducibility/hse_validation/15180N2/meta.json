@@ -1,0 +1,25 @@
+{
+ "name": "15180N2",
+ "directory": "15180N2",
+ "formula": "C84H32B4CuN12O16",
+ "natoms": 149,
+ "natoms_input": 298,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": true,
+ "kmesh": [
+  1,
+  6,
+  1
+ ],
+ "n_path_kpoints": 62,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 3098,
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

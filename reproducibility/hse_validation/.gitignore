@@ -1,0 +1,11 @@
+# Large or non-redistributable VASP files: keep them out of git.
+# POTCARs are licensed by VASP Software GmbH; WAVECAR/CHGCAR/LOCPOT go to Zenodo if needed.
+POTCAR
+WAVECAR
+CHGCAR
+CHG
+LOCPOT
+PROCAR
+DOSCAR
+vasprun.xml
+*.h5

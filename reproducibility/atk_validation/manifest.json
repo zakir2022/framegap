@@ -1,0 +1,272 @@
+{
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "relax": false,
+ "source": "hse_validation",
+ "jobs": [
+  {
+   "name": "05001N2",
+   "directory": "05001N2",
+   "formula": "C54H24B6O12",
+   "natoms": 96,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 1
+  },
+  {
+   "name": "09000N3",
+   "directory": "09000N3",
+   "formula": "C82H56N8",
+   "natoms": 146,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    1
+   ],
+   "n_path_kpoints": 39,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-space",
+   "dimensionality": "0D",
+   "tier": 1
+  },
+  {
+   "name": "11010N2",
+   "directory": "11010N2",
+   "formula": "C176H48B16N48Ni4O32S8",
+   "natoms": 332,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 2
+  },
+  {
+   "name": "11030N2",
+   "directory": "11030N2",
+   "formula": "C120H76N16",
+   "natoms": 212,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    2
+   ],
+   "n_path_kpoints": 36,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "2D",
+   "tier": 1
+  },
+  {
+   "name": "12000N2",
+   "directory": "12000N2",
+   "formula": "C36H24N6O6",
+   "natoms": 72,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 1
+  },
+  {
+   "name": "12060N2",
+   "directory": "12060N2",
+   "formula": "C176H64B16N32O32Zn4",
+   "natoms": 324,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 62,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 2
+  },
+  {
+   "name": "12061N2",
+   "directory": "12061N2",
+   "formula": "C176H64B16Cu4N32O32",
+   "natoms": 324,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 62,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 2
+  },
+  {
+   "name": "12062N2",
+   "directory": "12062N2",
+   "formula": "C176H64B16Co4N32O32",
+   "natoms": 324,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 62,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 2
+  },
+  {
+   "name": "15180N2",
+   "directory": "15180N2",
+   "formula": "C84H32B4CuN12O16",
+   "natoms": 149,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    6,
+    1
+   ],
+   "n_path_kpoints": 62,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 1
+  },
+  {
+   "name": "15183N2",
+   "directory": "15183N2",
+   "formula": "C84H32B4N12NiO16",
+   "natoms": 149,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    6,
+    1
+   ],
+   "n_path_kpoints": 62,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 1
+  },
+  {
+   "name": "18080N2",
+   "directory": "18080N2",
+   "formula": "C120H72Co2N16",
+   "natoms": 210,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": true,
+   "kmesh": [
+    5,
+    1,
+    1
+   ],
+   "n_path_kpoints": 64,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "2D",
+   "tier": 1
+  },
+  {
+   "name": "22360N2",
+   "directory": "22360N2",
+   "formula": "C72H42N4NiS4",
+   "natoms": 123,
+   "functional": "hse06",
+   "engine": "atk-lcao",
+   "spin_polarised": true,
+   "kmesh": [
+    6,
+    2,
+    1
+   ],
+   "n_path_kpoints": 72,
+   "steps": [
+    "atk_pbe",
+    "atk_hse"
+   ],
+   "pathway": "through-bond",
+   "dimensionality": "3D",
+   "tier": 1
+  }
+ ]
+}

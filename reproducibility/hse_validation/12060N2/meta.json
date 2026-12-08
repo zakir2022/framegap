@@ -1,0 +1,25 @@
+{
+ "name": "12060N2",
+ "directory": "12060N2",
+ "formula": "C176H64B16N32O32Zn4",
+ "natoms": 324,
+ "natoms_input": 648,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  6
+ ],
+ "n_path_kpoints": 62,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 21600,
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

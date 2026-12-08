@@ -1,0 +1,65 @@
+{
+ "n_path": 64,
+ "segments": [
+  {
+   "start": 0,
+   "stop": 7,
+   "label": "\u0393-X"
+  },
+  {
+   "start": 8,
+   "stop": 11,
+   "label": "X-S"
+  },
+  {
+   "start": 12,
+   "stop": 19,
+   "label": "S-Y"
+  },
+  {
+   "start": 20,
+   "stop": 23,
+   "label": "Y-\u0393"
+  },
+  {
+   "start": 24,
+   "stop": 27,
+   "label": "\u0393-Z"
+  },
+  {
+   "start": 28,
+   "stop": 35,
+   "label": "Z-U"
+  },
+  {
+   "start": 36,
+   "stop": 39,
+   "label": "U-R"
+  },
+  {
+   "start": 40,
+   "stop": 47,
+   "label": "R-T"
+  },
+  {
+   "start": 48,
+   "stop": 51,
+   "label": "T-Z"
+  },
+  {
+   "start": 52,
+   "stop": 55,
+   "label": "Y-T"
+  },
+  {
+   "start": 56,
+   "stop": 59,
+   "label": "U-X"
+  },
+  {
+   "start": 60,
+   "stop": 63,
+   "label": "S-R"
+  }
+ ]
+}

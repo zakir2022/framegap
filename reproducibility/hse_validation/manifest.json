@@ -1,0 +1,308 @@
+{
+ "functional": "hse06",
+ "relax": false,
+ "bands": true,
+ "jobs": [
+  {
+   "name": "05001N2",
+   "directory": "05001N2",
+   "formula": "C54H24B6O12",
+   "natoms": 96,
+   "natoms_input": 192,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 1032,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "09000N3",
+   "directory": "09000N3",
+   "formula": "C82H56N8",
+   "natoms": 146,
+   "natoms_input": 292,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    1
+   ],
+   "n_path_kpoints": 39,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 981,
+   "pathway": "through-space",
+   "dimensionality": "0D"
+  },
+  {
+   "name": "11010N2",
+   "directory": "11010N2",
+   "formula": "C176H48B16N48Ni4O32S8",
+   "natoms": 332,
+   "natoms_input": 664,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 22958,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "11030N2",
+   "directory": "11030N2",
+   "formula": "C120H76N16",
+   "natoms": 212,
+   "natoms_input": 212,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    2
+   ],
+   "n_path_kpoints": 36,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 2493,
+   "pathway": "through-bond",
+   "dimensionality": "2D"
+  },
+  {
+   "name": "12000N2",
+   "directory": "12000N2",
+   "formula": "C36H24N6O6",
+   "natoms": 72,
+   "natoms_input": 144,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 57,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 503,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "12060N2",
+   "directory": "12060N2",
+   "formula": "C176H64B16N32O32Zn4",
+   "natoms": 324,
+   "natoms_input": 648,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": false,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 62,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 21600,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "12061N2",
+   "directory": "12061N2",
+   "formula": "C176H64B16Cu4N32O32",
+   "natoms": 324,
+   "natoms_input": 648,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 62,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 21600,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "12062N2",
+   "directory": "12062N2",
+   "formula": "C176H64B16Co4N32O32",
+   "natoms": 324,
+   "natoms_input": 648,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    1,
+    6
+   ],
+   "n_path_kpoints": 62,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 21600,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "15180N2",
+   "directory": "15180N2",
+   "formula": "C84H32B4CuN12O16",
+   "natoms": 149,
+   "natoms_input": 298,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    6,
+    1
+   ],
+   "n_path_kpoints": 62,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 3098,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "15183N2",
+   "directory": "15183N2",
+   "formula": "C84H32B4N12NiO16",
+   "natoms": 149,
+   "natoms_input": 298,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    1,
+    6,
+    1
+   ],
+   "n_path_kpoints": 62,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 3098,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  },
+  {
+   "name": "18080N2",
+   "directory": "18080N2",
+   "formula": "C120H72Co2N16",
+   "natoms": 210,
+   "natoms_input": 420,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    5,
+    1,
+    1
+   ],
+   "n_path_kpoints": 64,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 7305,
+   "pathway": "through-bond",
+   "dimensionality": "2D"
+  },
+  {
+   "name": "22360N2",
+   "directory": "22360N2",
+   "formula": "C72H42N4NiS4",
+   "natoms": 123,
+   "natoms_input": 246,
+   "functional": "hse06",
+   "aexx": 0.25,
+   "spin_polarised": true,
+   "kmesh": [
+    6,
+    2,
+    1
+   ],
+   "n_path_kpoints": 72,
+   "hse_band_path": false,
+   "steps": [
+    "01_pbe",
+    "02_hse",
+    "03_pbe_bands"
+   ],
+   "estimated_core_hours": 3836,
+   "pathway": "through-bond",
+   "dimensionality": "3D"
+  }
+ ],
+ "estimated_core_hours_total": 110104
+}

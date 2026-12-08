@@ -1,0 +1,38 @@
+site_name: FrameGap
+site_description: Find conducting and semiconducting framework materials
+repo_url: https://github.com/zakir2022/framegap
+theme:
+  name: material
+  features: [navigation.sections, content.code.copy]
+plugins:
+  - search
+  - mkdocs-jupyter:
+      execute: false
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options: {show_source: false, docstring_style: numpy}
+markdown_extensions: [admonition, tables, toc]
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quick start: quickstart.md
+  - Training on a desktop CPU: laptop.md
+  - Datasets: data.md
+  - Methods:
+      - Conduction pathways: pathways.md
+      - Band-gap model: model.md
+      - Rankings: ranking.md
+      - HSE06 checks: hse.md
+      - Band alignment: alignment.md
+  - Tutorials:
+      - Screen and rank: tutorials/01_screen_and_rank.ipynb
+      - HSE06 check on one hit: tutorials/02_hse_check.ipynb
+      - Band edges vs redox: tutorials/03_band_edges.ipynb
+      - Conduction pathway: tutorials/04_conduction_pathway.ipynb
+  - Worked example: worked_example.md
+  - Validation: validation.md
+  - Command line: cli.md
+  - Python API: api.md
+  - FAQ: faq.md

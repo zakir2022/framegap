@@ -1,0 +1,22 @@
+{
+ "name": "09000N3",
+ "directory": "09000N3",
+ "formula": "C82H56N8",
+ "natoms": 146,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  1
+ ],
+ "n_path_kpoints": 39,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-space",
+ "dimensionality": "0D",
+ "tier": 1
+}

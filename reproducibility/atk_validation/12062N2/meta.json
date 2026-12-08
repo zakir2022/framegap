@@ -1,0 +1,22 @@
+{
+ "name": "12062N2",
+ "directory": "12062N2",
+ "formula": "C176H64B16Co4N32O32",
+ "natoms": 324,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": true,
+ "kmesh": [
+  1,
+  1,
+  6
+ ],
+ "n_path_kpoints": 62,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "3D",
+ "tier": 2
+}

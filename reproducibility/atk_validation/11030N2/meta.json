@@ -1,0 +1,22 @@
+{
+ "name": "11030N2",
+ "directory": "11030N2",
+ "formula": "C120H76N16",
+ "natoms": 212,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  2
+ ],
+ "n_path_kpoints": 36,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "2D",
+ "tier": 1
+}

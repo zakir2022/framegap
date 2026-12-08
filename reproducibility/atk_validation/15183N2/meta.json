@@ -1,0 +1,22 @@
+{
+ "name": "15183N2",
+ "directory": "15183N2",
+ "formula": "C84H32B4N12NiO16",
+ "natoms": 149,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": true,
+ "kmesh": [
+  1,
+  6,
+  1
+ ],
+ "n_path_kpoints": 62,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "3D",
+ "tier": 1
+}

@@ -1,0 +1,13 @@
+name,cof_name,role
+05001N2,COF-5,boronate 2D COF; wide-gap reference
+09000N3,COF-300,3D sp3 imine COF; insulating reference (no conjugated network)
+11030N2,COF-366,porphyrin imine COF; semiconducting
+12000N2,TpPa-1,beta-ketoenamine COF; semiconducting photocatalyst reference
+11010N2,2D-NiPc-BTDA-COF,Ni-phthalocyanine COF; conductive-COF class
+12060N2,ZnPc-COF,Zn-phthalocyanine boronate COF
+12061N2,CuPc-COF,Cu-phthalocyanine boronate COF
+12062N2,CoPc-COF,Co-phthalocyanine boronate COF
+15180N2,DCuPc-ANDI-COF,Cu-phthalocyanine imide COF
+15183N2,DNiPc-ANDI-COF,Ni-phthalocyanine imide COF
+18080N2,COF-366-Co,Co-porphyrin COF (electrocatalysis reference)
+22360N2,Ni-TAP,Ni d-pi COF

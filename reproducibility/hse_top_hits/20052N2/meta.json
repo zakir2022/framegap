@@ -1,0 +1,31 @@
+{
+ "name": "20052N2",
+ "directory": "20052N2",
+ "formula": "C152H88Cu2N16O8",
+ "natoms": 266,
+ "natoms_input": 532,
+ "functional": "hse06",
+ "aexx": 0.25,
+ "spin_polarised": true,
+ "kmesh": [
+  1,
+  1,
+  6
+ ],
+ "n_path_kpoints": 54,
+ "hse_band_path": false,
+ "steps": [
+  "01_pbe",
+  "02_hse",
+  "03_pbe_bands"
+ ],
+ "estimated_core_hours": 13191,
+ "ml_gap": "2.188197490089014",
+ "ml_gap_std": "0.15519139831708795",
+ "rank_conductor": "10",
+ "rank_photocatalyst": "4",
+ "rank_support": "37",
+ "selected_for": "photocatalyst",
+ "pathway": "through-bond",
+ "dimensionality": "3D"
+}

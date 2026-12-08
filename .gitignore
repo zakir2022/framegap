@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+site/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+/data/
+/runs/
+/hse_bundle/
+*.joblib
+.cache/

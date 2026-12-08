@@ -1,0 +1,22 @@
+{
+ "name": "05001N2",
+ "directory": "05001N2",
+ "formula": "C54H24B6O12",
+ "natoms": 96,
+ "functional": "hse06",
+ "engine": "atk-lcao",
+ "spin_polarised": false,
+ "kmesh": [
+  1,
+  1,
+  6
+ ],
+ "n_path_kpoints": 57,
+ "steps": [
+  "atk_pbe",
+  "atk_hse"
+ ],
+ "pathway": "through-bond",
+ "dimensionality": "3D",
+ "tier": 1
+}

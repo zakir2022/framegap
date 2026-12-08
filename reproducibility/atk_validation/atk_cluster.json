@@ -1,0 +1,11 @@
+{
+ "nodes": 1,
+ "ntasks_per_node": 32,
+ "walltime": "48:00:00",
+ "partition": null,
+ "account": null,
+ "modules": [
+  "# module load quantumatk"
+ ],
+ "atk_cmd": "mpiexec atkpython"
+}

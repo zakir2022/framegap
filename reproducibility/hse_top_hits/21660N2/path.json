@@ -1,0 +1,40 @@
+{
+ "n_path": 56,
+ "segments": [
+  {
+   "start": 0,
+   "stop": 3,
+   "label": "X-\u0393"
+  },
+  {
+   "start": 4,
+   "stop": 14,
+   "label": "\u0393-Y"
+  },
+  {
+   "start": 15,
+   "stop": 25,
+   "label": "L-\u0393"
+  },
+  {
+   "start": 26,
+   "stop": 29,
+   "label": "\u0393-Z"
+  },
+  {
+   "start": 30,
+   "stop": 33,
+   "label": "N-\u0393"
+  },
+  {
+   "start": 34,
+   "stop": 44,
+   "label": "\u0393-M"
+  },
+  {
+   "start": 45,
+   "stop": 55,
+   "label": "R-\u0393"
+  }
+ ]
+}
