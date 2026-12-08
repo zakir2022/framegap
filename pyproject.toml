@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "framegap"
-version = "0.1.0.dev0"
+dynamic = ["version"]
 description = "Find conducting and semiconducting COFs, MOFs and framework hybrids: ML band-gap screening, conduction pathways, band alignment and HSE06 job bundles"
 readme = "README.md"
 license = "MIT"
@@ -12,6 +12,8 @@ requires-python = ">=3.11"
 authors = [{ name = "Zakir Ullah", email = "azazay1@gmail.com" }]
 keywords = ["COF", "MOF", "band gap", "conductivity", "photocatalysis", "DFT", "HSE06", "machine learning"]
 classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -21,7 +23,7 @@ classifiers = [
   "Intended Audience :: Science/Research",
 ]
 dependencies = [
-  "reticore>=0.3.1",
+  "reticore>=0.4.0",
   "ase>=3.23",
   "numpy>=1.24",
   "scipy>=1.10",
@@ -41,8 +43,17 @@ framegap = "framegap.cli:main"
 [project.urls]
 Homepage = "https://github.com/zakir2022/framegap"
 Documentation = "https://github.com/zakir2022/framegap/tree/main/docs"
+Source = "https://github.com/zakir2022/framegap"
 Issues = "https://github.com/zakir2022/framegap/issues"
 Changelog = "https://github.com/zakir2022/framegap/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/framegap/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+# Keep the source package small: the reproducibility data, docs and notebooks
+# stay in the repository (and the Zenodo archive), not on PyPI.
+include = ["/src/framegap", "/tests", "/README.md", "/LICENSE", "/CHANGELOG.md", "/CITATION.cff", "/pyproject.toml"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/framegap"]

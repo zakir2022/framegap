@@ -24,7 +24,6 @@ conda create -n framegap -c conda-forge python=3.12 ase numpy scipy scikit-learn
 conda activate framegap
 git clone https://github.com/zakir2022/framegap
 cd framegap
-pip install ci\reticore-0.1.1-py3-none-any.whl
 pip install -e .
 
 framegap fetch qmof D:\data\qmof

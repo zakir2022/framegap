@@ -12,7 +12,7 @@ from .graph import BondGraph, build_graph, periodic_dimensionality
 from .pathway import PathwayResult, classify_pathway
 from .structure import read_structure
 
-__version__ = "0.1.0.dev0"
+__version__ = "0.1.0"
 
 __all__ = [
     "BondGraph",

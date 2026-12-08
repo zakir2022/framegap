@@ -8,20 +8,17 @@ handling and bond graphs.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install reticore
-pip install framegap            # once released; until then: pip install -e . from a clone
+pip install framegap            # also installs reticore>=0.4.0
 pip install "framegap[plot]"    # adds matplotlib for the band-edge and top-hits figures
+pip install "framegap[symmetry]"  # adds spglib for --primitive
 ```
-
-While reticore is not on PyPI, install it from its wheel or repository first, e.g.
-`pip install reticore-0.1.1-py3-none-any.whl`.
 
 ## conda
 
 ```bash
 conda create -n framegap -c conda-forge python=3.12 ase numpy scipy scikit-learn joblib matplotlib
 conda activate framegap
-pip install reticore framegap
+pip install framegap
 ```
 
 ## On the cluster

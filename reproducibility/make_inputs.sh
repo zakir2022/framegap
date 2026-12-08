@@ -1,6 +1,6 @@
 #!/bin/bash
 # Regenerate every committed input in this folder from the public datasets.
-# Needs: git, and FrameGap installed (pip install ci/reticore-*.whl . from the repo root).
+# Needs: git, and FrameGap installed (pip install "framegap[symmetry]", or pip install -e ".[symmetry]" from the repo root).
 # Usage: bash reproducibility/make_inputs.sh [workdir]
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"

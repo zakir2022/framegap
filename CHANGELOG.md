@@ -6,6 +6,10 @@ All notable changes to FrameGap are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-08
+
+First public release.
+
 ### Added
 - Code of conduct, support section and issue templates for the public repository.
 - `framegap calibrate` and `GapModel.calibrate`: scale the ensemble spread to calibrated error bars on new HSE06 results (stored in the model).
@@ -18,6 +22,7 @@ All notable changes to FrameGap are documented here. The format follows
 - `framegap bundle --primitive` (spglib) to undo stored supercells.
 
 ### Changed
+- Depends on reticore 0.4.0 from PyPI (no vendored wheel).
 - The hybrid run gets the zero-weight band path only for cells of up to 60 atoms by default.
 
 ## [0.1.0.dev0] – 2026-12-03

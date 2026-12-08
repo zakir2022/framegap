@@ -19,7 +19,7 @@ that they get exactly the same files.
 ## Regenerate and verify
 
 ```bash
-pip install ci/reticore-*.whl -e ".[symmetry]"  # from the repository root
+pip install -e ".[symmetry]"  # from the repository root
 bash reproducibility/make_inputs.sh /tmp/work    # about 5 minutes on 4 cores
 git status reproducibility/                       # no changes = identical files
 ```

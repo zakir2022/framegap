@@ -8,8 +8,8 @@ abstract: >-
   band-gap model, a conduction-pathway classifier with a 0D-3D dimensionality label,
   band-edge alignment against water-splitting and CO2-reduction potentials, carrier
   effective masses, task-specific rankings and ready-to-run HSE06 job bundles.
-version: 0.1.0.dev0
-date-released: "2026-12-03"
+version: 0.1.0
+date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/zakir2022/framegap"
 keywords:

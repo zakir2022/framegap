@@ -8,6 +8,8 @@ import pytest
 pytest.importorskip("reticore.calc", reason="needs reticore>=0.3")
 
 ROOT = Path(__file__).resolve().parents[1] / "reproducibility"
+pytestmark = pytest.mark.skipif(not (ROOT / "hse_validation").exists(),
+                                reason="needs the repository's reproducibility/ folder (not in the sdist)")
 
 
 def test_atk_bundle_from_vasp(tmp_path):

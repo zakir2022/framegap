@@ -8,7 +8,8 @@
   <a href="https://github.com/zakir2022/framegap/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/zakir2022/framegap/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
-  <img alt="Status" src="https://img.shields.io/badge/status-early%20development-orange">
+  <a href="https://pypi.org/project/framegap/"><img alt="PyPI" src="https://img.shields.io/pypi/v/framegap"></a>
+  <img alt="Status" src="https://img.shields.io/badge/status-alpha-orange">
 </p>
 
 ---
@@ -39,14 +40,14 @@ CIF folder ─► checks ─► conduction pathway (0D-3D) ─► descriptors �
 ```
 
 > [!NOTE]
-> FrameGap is in early development (v0.1.0.dev0). Structure handling, bond graphs and
-> anchoring-site detection come from the shared core library **reticore**.
+> FrameGap 0.1.0 is an early (alpha) release; interfaces may still change. Structure handling,
+> bond graphs and anchoring-site detection come from the shared core library **reticore**.
 
 ## Installation
 
 ```bash
-pip install reticore            # shared core (see docs/installation.md while it is unreleased)
-pip install -e ".[plot]"        # from a clone of this repository
+pip install framegap            # also installs reticore, the shared core library
+pip install "framegap[plot]"    # adds matplotlib for the figures
 ```
 
 ## Quick start
