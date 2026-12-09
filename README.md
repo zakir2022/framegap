@@ -9,6 +9,7 @@
   <img alt="Python" src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
   <a href="https://pypi.org/project/framegap/"><img alt="PyPI" src="https://img.shields.io/pypi/v/framegap"></a>
+  <a href="https://doi.org/10.5281/zenodo.24993805"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24993805.svg"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-alpha-orange">
 </p>
 
@@ -88,8 +89,25 @@ the periodic bond graph.
 
 ## Citation
 
-If you use FrameGap, please cite it (see [`CITATION.cff`](CITATION.cff)) and the datasets you
-used: QMOF (Rosen et al., *Matter* 2021; *npj Comput. Mater.* 2022), CURATED COFs (Ongari et al.,
+If FrameGap helps your research, please cite it:
+
+> Zakir Ullah. *FrameGap: finding conducting and semiconducting framework materials*.
+> Zenodo. https://doi.org/10.5281/zenodo.24993805
+
+```bibtex
+@software{framegap,
+  author    = {Ullah, Zakir},
+  title     = {FrameGap: finding conducting and semiconducting framework materials},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24993805},
+  url       = {https://doi.org/10.5281/zenodo.24993805}
+}
+```
+
+This DOI always points to the latest version; each release also has its own DOI on Zenodo.
+GitHub's "Cite this repository" button gives the same from [`CITATION.cff`](CITATION.cff).
+
+Please also cite the datasets you used: QMOF (Rosen et al., *Matter* 2021; *npj Comput. Mater.* 2022), CURATED COFs (Ongari et al.,
 *ACS Cent. Sci.* 2019) and CoRE MOF 2024.
 
 ## Contributing and support

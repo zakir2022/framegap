@@ -33,3 +33,9 @@ All tutorials run on a laptop in a few minutes.
 
 The [worked example](worked_example.md) reproduces the top-hits figure of the paper from
 `screen.csv` and `hse_results.csv`.
+
+## Citing
+
+If FrameGap helps your research, please cite it: Zakir Ullah, *FrameGap: finding conducting and
+semiconducting framework materials*, Zenodo, <https://doi.org/10.5281/zenodo.24993805>.
+The README has a BibTeX entry, and `CITATION.cff` drives GitHub's "Cite this repository" button.

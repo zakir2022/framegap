@@ -6,6 +6,9 @@ All notable changes to FrameGap are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- Zenodo DOI (10.5281/zenodo.24993805): badge, citation and BibTeX in the README, `doi` in `CITATION.cff`.
+
 ## [0.1.0] - 2026-12-08
 
 First public release.
